@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Forever Loot Alert
+## Notes: Boss equipment alerts and loot history
+## Notes-ruRU: Уведомления об экипировке боссов и история добычи
+## Version: 0.4.3
+## X-License: MIT
+## SavedVariables: ForeverLootAlertDB
+## OptionalDeps: Auctionator
+
+Locales.lua
+Core.lua
+EncounterTracker.lua
+LootTracker.lua
+Sync.lua
+GearProfiles.lua
+GearScore.lua
+MarketData.lua
+DropRates.lua
+GearEvaluator.lua
+GearSettings.lua
+Notifications.lua
+History.lua
+Diagnostics.lua
+Minimap.lua
+Settings.lua

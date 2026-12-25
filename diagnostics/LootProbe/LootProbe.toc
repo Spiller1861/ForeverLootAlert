@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: LootProbe
+## Notes: Forever Loot Alert API diagnostics
+## Version: 0.1.2
+## SavedVariables: LootProbeDB
+
+LootProbe.lua
